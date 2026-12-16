@@ -46,12 +46,13 @@
     <a href="/">← Back to Home</a>
   </div>
 
-  <iframe 
-    src="https://gamedistribution.com" 
-    scrolling="none" 
-    frameborder="0" 
-    allowfullscreen>
-  </iframe>
+  <iframe id="gameFrame" scrolling="none" frameborder="0" allowfullscreen></iframe>
+
+  <script>
+    const gameId = "6366a331d6144803933c68b2f63cde15";
+    const referrer = encodeURIComponent(window.location.href);
+    document.getElementById("gameFrame").src = "https://gamedistribution.com" + gameId + "/?gd_sdk_referrer_url=" + referrer;
+  </script>
 
 </body>
 </html>
