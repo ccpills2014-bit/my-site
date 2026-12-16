@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The Final Earth 2</title>
+  <title>PolyTrack</title>
   <style>
     * {
       margin: 0;
@@ -46,13 +46,11 @@
     <a href="/">← Back to Home</a>
   </div>
 
-  <iframe id="gameFrame" scrolling="none" frameborder="0" allowfullscreen></iframe>
+  <iframe id="gameFrame" frameborder="0" allow="gamepad *;" allowfullscreen></iframe>
 
   <script>
-    const gameId = "6366a331d6144803933c68b2f63cde15";
-    const domain = ["html5", "gamedistribution", "com"].join(".");
-    const referrer = encodeURIComponent(window.location.href);
-    document.getElementById("gameFrame").src = "https://" + domain + "/" + gameId + "/?gd_sdk_referrer_url=" + referrer;
+    const host = ["www", "crazygames", "com"].join(".");
+    document.getElementById("gameFrame").src = "https://" + host + "/embed/polytrack";
   </script>
 
 </body>
