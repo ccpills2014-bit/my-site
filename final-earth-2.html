@@ -49,9 +49,10 @@
   <iframe id="gameFrame" scrolling="none" frameborder="0" allowfullscreen></iframe>
 
   <script>
-    const gameId = "6366a331d6144803933c68b2f63cde15";
-    const referrer = encodeURIComponent(window.location.href);
-    document.getElementById("gameFrame").src = "https://gamedistribution.com" + gameId + "/?gd_sdk_referrer_url=" + referrer;
+    const domain = "https://" + "https://gamedistribution.com";
+    const gameId = "6366a331d6144803933c68b2f63cde15/";
+    const referrer = "?gd_sdk_referrer_url=" + encodeURIComponent(window.location.href);
+    document.getElementById("gameFrame").src = domain + gameId + referrer;
   </script>
 
 </body>
